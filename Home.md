@@ -12,8 +12,6 @@ Im November 2010 wurde eCamp2 als Opensource unter der APGL License veröffentli
 ## Team
 * Pirmin Mattmann / Forte, Projektleitung
 * Urban Suppiger / Smiley, Projektleitung
-* Laurin Murer / Itchy, Entwicklung
-* Aurelian Ammon / Fric, Entwicklung
 
 Möchtest du gerne am Projekt mitarbeiten oder hast du sonstige Anregungen? Melde dich bitte unter ecamp@pfadiluzern.ch.
 
