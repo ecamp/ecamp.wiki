@@ -20,3 +20,6 @@ For Database:
  (aso possible in dashboard --> Encryption Legacy)
 - Disable SQL Mode ONLY_FULL_GROUP_BY and Strict mode (STRICT_TRANS_TABLES or STRICT_ALL_TABLES)
 
+Recaptcha
+Goto https://www.google.com/recaptcha/admin
+Add digitalocean app URI to list of domains to allow testing with DO local URI
